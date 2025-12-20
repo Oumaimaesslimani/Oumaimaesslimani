@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <h1 align="center">Hi 👋, I'm Oumaima Esslimani</h1>
-<h3 align="center">Data Scientist | AI & Data Consultant</h3>
+<h3 align="center">Data Scientist | AI & Data Analytics Engineer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/oumaima-esslimani/" target="_blank">
